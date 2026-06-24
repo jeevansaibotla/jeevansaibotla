@@ -1,4 +1,4 @@
-# Hi, I'm Jeevan Sai Kumar Botla 👋
+# Hi, I'm JEEVAN SAI KUMAR BOTLA 👋
 
 🎓 B.Tech CSE Undergrad &nbsp;|&nbsp; 🐳 DevOps Enthusiast &nbsp;|&nbsp; ☁️ Cloud & CI/CD Builder
 
